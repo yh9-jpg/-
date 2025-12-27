@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Donor Listing Disabled • تم إيقاف عرض المتبرعين</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="donors-page">
+    <div class="container donors-header">
+        <div class="logo-section">
+            <img src="assets/logo.png" alt="فريق سواعد النور الخيري" class="logo-img">
+            <div class="logo-text">
+                <h1 class="team-name-ar">فريق سواعد النور الخيري</h1>
+                <span class="verified-badge">Verified Charity Team • Gaza – Palestine</span>
+            </div>
+        </div>
+        <h2>Donor Listing Disabled • تم إيقاف عرض المتبرعين</h2>
+        <p>
+            Donor transparency reports are no longer published. لم يعد عرض المتبرعين أو التقارير متاحاً.
+        </p>
+    </div>
+
+    <div class="container">
+        <div class="donors-card">
+            <p>
+                We continue to deliver aid, but public donor listings and transparency reports have been removed permanently.
+                يواصل الفريق توزيع المساعدات، لكن تم إيقاف نشر قوائم المتبرعين أو التقارير بشكل نهائي.
+            </p>
+            <div class="centered" style="margin-top: 1rem;">
+                <a class="btn primary-btn" href="index.html">Back to Home • العودة للرئيسية</a>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer" style="margin-top: 2rem;">
+        <div class="container footer-content">
+            <p>© <span id="year"></span> فريق سواعد النور الخيري – All rights reserved.</p>
+            <div class="footer-links">
+                <a href="index.html">Home • الرئيسية</a>
+                <a href="#top">Top</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const y = document.getElementById("year");
+            if (y) y.textContent = new Date().getFullYear();
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+{
+  "stats": {
+    "families": 250,
+    "meals": 3500,
+    "volunteers": 45
+  },
+  "wallet": {
+    "address": "TP8KDoinUf5KP6PLer9esvGpLu3Cohj5cK"
+  },
+  "contact": {
+    "email": "example@sawaed-alnoor.org"
+  },
+  "videos": [
+    {
+      "title_en": "Food parcels distribution for displaced families",
+      "title_ar": "توزيع سلال غذائية للعائلات النازحة",
+      "embed_url": "https://www.youtube.com/embed/VIDEO_ID_1"
+    },
+    {
+      "title_en": "Winter clothing campaign for children",
+      "title_ar": "حملة كسوة الشتاء للأطفال",
+      "embed_url": "https://www.youtube.com/embed/VIDEO_ID_2"
+    }
+  ],
+  "updates": [
+    {
+      "title_en": "Emergency tents support in northern Gaza",
+      "text_en": "We supported dozens of families with tents and basic supplies after their homes were completely destroyed.",
+      "text_ar": "قمنا بدعم عشرات العائلات بالخيام والاحتياجات الأساسية بعد تدمير منازلهم بالكامل.",
+      "date": "2024-12-01"
+    }
+  ],
+  "donors": []
+}
